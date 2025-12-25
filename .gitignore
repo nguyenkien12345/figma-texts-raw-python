@@ -1,0 +1,14 @@
+./.idea
+./.venv
+./.env
+./__pycache__/
+
+.idea
+.venv
+.env
+__pycache__/
+
+*.pyc
+
+figma_texts_*.json
+figma_texts_*.csv
